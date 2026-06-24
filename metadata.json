@@ -1,0 +1,6 @@
+{
+  "name": "KeyLine vCAPTCHA",
+  "description": "A secure, glowing orange CAPTCHA service with behavioral analysis, risk scoring, honeypot protection, and real-time developer admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
